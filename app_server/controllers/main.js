@@ -8,7 +8,7 @@ const withCookie = (req) => ({ headers: { cookie: req.headers.cookie || '' } });
 
 // Home page – the menu itself is drawn by the Angular HomeList component (GET /api/cakes)
 const index = (req, res) => {
-  res.render('index', { title: 'Cakes by Isabelle', active: 'home' });
+  res.render('index', { title: 'Menu', active: 'home' });
 };
 
 // Orders page – the list is drawn by the Angular OrdersList component (GET /api/orders)
